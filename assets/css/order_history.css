@@ -1,0 +1,84 @@
+﻿.order-history-container {
+  max-width: 1060px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #eef4ff;
+  margin-bottom: 14px;
+}
+
+.order-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.filter-tabs,
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-tabs select,
+.date-input {
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #1b2231;
+  color: var(--text);
+  padding: 0 10px;
+}
+
+.order-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.order-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-table th,
+.order-table td {
+  border: 1px solid var(--line);
+  padding: 11px;
+  text-align: left;
+}
+
+.order-table th {
+  background: #223654;
+  color: #edf3ff;
+}
+
+.order-table td {
+  background: #273043;
+  color: var(--text);
+}
+
+.details-btn,
+.details-btnn {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+.details-btn:hover,
+.details-btnn:hover {
+  background: var(--primary-hover);
+}
+

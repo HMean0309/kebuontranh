@@ -1,0 +1,136 @@
+﻿@import url('./styles.css');
+
+main .container {
+  display: block;
+}
+
+.product-content {
+  width: 100%;
+}
+
+.product-details {
+  display: grid;
+  grid-template-columns: minmax(280px, 44%) minmax(320px, 56%);
+  gap: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.product-image {
+  background: #1b2231;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 380px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-info h1,
+.product-info h1[style] {
+  color: #eef4ff !important;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.category {
+  color: var(--muted);
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.price {
+  margin-bottom: 10px;
+}
+
+.description,
+.description[style] {
+  color: #c2cde0 !important;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.stock-line {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 6px 12px;
+  margin-bottom: 14px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.stock-line.in {
+  color: #9ce6c1;
+  background: rgba(38, 162, 105, 0.2);
+}
+
+.stock-line.out {
+  color: #ffb8c3;
+  background: rgba(214, 59, 82, 0.2);
+}
+
+.quantity-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.add-to-cart.disabled-btn {
+  background: #6b768f !important;
+  cursor: not-allowed !important;
+}
+
+.quantity-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #1b2231;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.quantity-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.quantity-input {
+  width: 56px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #1b2231;
+  color: var(--text);
+  text-align: center;
+}
+
+.add-to-cart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 18px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.add-to-cart:hover {
+  background: var(--primary-hover);
+}
+
+@media (max-width: 980px) {
+  .product-details {
+    grid-template-columns: 1fr;
+  }
+}
+

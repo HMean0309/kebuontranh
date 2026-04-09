@@ -1,0 +1,10 @@
+RewriteEngine On
+AddDefaultCharset UTF-8
+
+RewriteRule ^$ public/index.php [L]
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^ public/index.php [L,QSA]
